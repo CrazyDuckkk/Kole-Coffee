@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KOLE Coffee Roastery | Hand-Roasted Artisanal Coffee</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#7b5735",
+                    "inverse-on-surface": "#f5f0e4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#534436",
+                    "on-primary-container": "#fffbff",
+                    "outline": "#857464",
+                    "surface-container-low": "#f8f3e7",
+                    "on-secondary-container": "#785433",
+                    "surface-container": "#f2eee2",
+                    "primary": "#864f00",
+                    "surface-dim": "#dedace",
+                    "surface-variant": "#e7e2d6",
+                    "surface-tint": "#895100",
+                    "secondary-fixed-dim": "#eebd94",
+                    "background": "#fef9ed",
+                    "on-primary-fixed": "#2c1600",
+                    "secondary-container": "#fdcba1",
+                    "on-tertiary-fixed": "#3a0a00",
+                    "surface-container-high": "#ede8dc",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed": "#ffdcbc",
+                    "primary-container": "#a86500",
+                    "on-tertiary-fixed-variant": "#7b2e16",
+                    "error": "#ba1a1a",
+                    "on-background": "#1d1c15",
+                    "surface": "#fef9ed",
+                    "surface-bright": "#fef9ed",
+                    "on-primary-fixed-variant": "#683c00",
+                    "on-surface": "#1d1c15",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#d8c3b1",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#974228",
+                    "primary-fixed-dim": "#ffb86c",
+                    "on-secondary-fixed-variant": "#613f20",
+                    "on-tertiary-container": "#fffbff",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb59f",
+                    "surface-container-highest": "#e7e2d6",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#323029",
+                    "tertiary-container": "#b65a3e",
+                    "on-secondary-fixed": "#2e1500",
+                    "secondary-fixed": "#ffdcc1",
+                    "tertiary-fixed": "#ffdbd1",
+                    "inverse-primary": "#ffb86c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "sm": "8px",
+                    "xl": "40px",
+                    "md": "16px",
+                    "gutter": "24px",
+                    "unit": "4px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "headline-md": ["Playfair Display"],
+                    "label-md": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "42px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      body { background-color: #fef9ed; }
+      .bean-grain {
+        background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%237b5735' fill-opacity='0.05' fill-rule='evenodd'%3E%3Ccircle cx='3' cy='3' r='1'/%3E%3Ccircle cx='13' cy='13' r='1'/%3E%3C/g%3E%3C/svg%3E");
+      }
+      .roast-gradient {
+        background: linear-gradient(90deg, #fef9ed 0%, #c97f22 50%, #5e3d1e 100%);
+      }
+      .card-shadow {
+        box-shadow: 0 4px 12px -2px rgba(123, 87, 53, 0.08);
+      }
+      .active-nav-border {
+        border-bottom: 2px solid #864f00;
+      }
+      .custom-3d-button {
+        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bean-grain font-body-md text-on-surface antialiased">
+<!-- Top Navigation Bar (Shared Component: TopAppBar) -->
+<header class="w-full top-0 sticky z-50 bg-background/95 backdrop-blur-md">
+<nav class="flex justify-between items-center px-margin-mobile md:px-margin-desktop py-md w-full max-w-7xl mx-auto">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform" data-icon="menu">menu</span>
+<span class="font-display-lg text-headline-sm md:text-headline-md text-primary tracking-tight">KOLE</span>
+</div>
+<div class="hidden md:flex gap-xl items-center">
+<a class="font-label-md text-primary font-bold transition-colors active-nav-border" href="#">Home</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Our Coffee</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Brewing Guides</a>
+<a class="font-label-md text-on-surface-variant hover:text-primary transition-colors" href="#">Wholesale</a>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform" data-icon="search">search</span>
+<span class="material-symbols-outlined text-primary cursor-pointer active:scale-95 transition-transform" data-icon="shopping_bag">shopping_bag</span>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-[707px] flex items-center px-margin-mobile md:px-margin-desktop py-xl overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A warm, atmospheric lifestyle shot of a steaming pour-over coffee being meticulously prepared in a sun-drenched, rustic kitchen. The light catches the vapor rising from the ceramic dripper, highlighting the rich, caramel tones of the fresh coffee. The setting features light oak wood, ceramic textures, and a soft cream color palette, evoking a sense of peaceful morning ritual and artisanal quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHJxvHuZyZOFn5YLEXHOwUKj0zajF4tlGWZ2KW69Ewt5ZrtnKu6mOrgWxbE8apCfAqFmSwvnxut95BZEQEs4iY2PjogMILrr3pbB_qYi1WxOCAohWpez1N4La3nFLUubwggxCaoCyxyBpUkI4s0qyPQSxT2A4PjPqN3yS2wg5mJ6Ncg5xYao2YVd15YnIhUtMAcZG2CxTWdsNX6JPDgHVia9gs2Vw14135FzpfQdX6BF0pK9rmXzK1VvHKY8URbvaOoyz9z0-nb0P-"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background/90 via-background/40 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-2xl">
+<span class="inline-block font-label-md text-tertiary tracking-widest uppercase mb-md">Small Batch Roastery</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-md">Crafted with Care</h1>
+<p class="font-body-lg text-on-surface-variant mb-xl max-w-lg">
+                    From the high altitudes of Ethiopia to your morning mug. We roast in small batches to preserve the complex soul of every single bean.
+                </p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-primary text-on-primary px-xl py-md rounded-lg font-label-md custom-3d-button hover:bg-primary-container transition-all active:scale-95">
+                        Explore the Roastery
+                    </button>
+<button class="border border-secondary text-secondary px-xl py-md rounded-lg font-label-md hover:bg-secondary/5 transition-all">
+                        Brewing Guides
+                    </button>
+</div>
+</div>
+</section>
+<!-- Featured Products -->
+<section class="py-xl px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-xl">
+<div>
+<h2 class="font-display-lg text-headline-md text-on-surface mb-sm">The Season's Best</h2>
+<p class="text-on-surface-variant">Hand-picked selections for the curious palate.</p>
+</div>
+<a class="hidden md:flex items-center gap-xs text-primary font-label-md hover:underline" href="#">
+                    View All <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<!-- Bento-ish Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter">
+<!-- Card 1 -->
+<div class="group bg-white border border-outline-variant rounded-xl overflow-hidden card-shadow transition-transform hover:-translate-y-2">
+<div class="h-72 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A premium bag of coffee beans resting on a bed of fresh unroasted green coffee berries. The packaging is minimalist, with elegant typography and deep espresso accents. Soft sunlight streams in from a window, creating warm highlights on the texture of the craft paper bag and the organic shapes of the beans. The overall mood is sophisticated and natural." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5kX4RELY5WorLWtjS92yUvpWtRKMn5MyFmgOKtFUWUMQ8LYbShz3WxUi-hnyFLqX9hJY_ALc704xnClyvlWnnxe7Rgo2XeM21q1Xg6W5UO_eXwMJK_zm9FgZbnqofdTdWZorkwpa2fgUUO1qFpt_YRP7H8N-bEEW21DRa-DGvImaH8efTlKHZ2MUPwfMw04iT8JLhPRq7guMYFFl27pFHBx_-x0h6rQ3ptA7tFLi3qX2cxa8-Gh7hPjehI3jZYxCT1-DZLvvKeNPe"/>
+<div class="absolute top-md left-md bg-tertiary text-on-tertiary px-sm py-xs text-label-sm rounded uppercase font-bold">Limited Edition</div>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-display-lg text-headline-sm text-secondary">Ethiopia Yirgacheffe</h3>
+<span class="font-label-md text-primary">$24.00</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-lg">Notes of jasmine, lemon zest, and wild honey. Silky body with a tea-like finish.</p>
+<!-- Roast Level Indicator -->
+<div class="space-y-sm">
+<div class="flex justify-between text-label-sm text-on-surface-variant italic">
+<span>Light</span>
+<span>Roast Profile</span>
+<span>Dark</span>
+</div>
+<div class="relative h-2 w-full roast-gradient rounded-full">
+<div class="absolute left-[15%] -top-1 w-4 h-4 bg-secondary rounded-full border-2 border-white shadow-sm"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group bg-white border border-outline-variant rounded-xl overflow-hidden card-shadow transition-transform hover:-translate-y-2">
+<div class="h-72 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close-up of freshly roasted dark coffee beans overflowing from a wooden scoop onto a slate surface. The beans are oily and rich in color, ranging from deep mahogany to nearly black. The lighting is dramatic and warm, emphasizing the texture and freshness of the roast. The background is a soft-focus warm cream, matching the KOLE brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcT5LGvv-2vlfNLS7qjc0HU6q85ojsxtqMAY0M9Md7Log0x0NaDaNnBjcD5O0plhWZQIy8MgofCSNndzMgTeYezBn8k9TgqA2CXMWXd4lpGNVHyjn31A1KX33QcjTrBoWuNXJt7RhADX0QzGsLFLWOzYdbYCV3ru6miXwN__ViWW5flwPV6MOeVGWYE2PqpuATUBkeY-xZXPT1Hpl6ok0CsJHImYl1G4s9h0nm5qe918tnYg-wRemQmnrLnVfLU_tOpixqNMO0cUjs"/>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-display-lg text-headline-sm text-secondary">Midnight Blend</h3>
+<span class="font-label-md text-primary">$19.00</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-lg">Rich dark chocolate, toasted walnuts, and a heavy, velvety mouthfeel.</p>
+<div class="space-y-sm">
+<div class="flex justify-between text-label-sm text-on-surface-variant italic">
+<span>Light</span>
+<span>Roast Profile</span>
+<span>Dark</span>
+</div>
+<div class="relative h-2 w-full roast-gradient rounded-full">
+<div class="absolute left-[85%] -top-1 w-4 h-4 bg-secondary rounded-full border-2 border-white shadow-sm"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group bg-white border border-outline-variant rounded-xl overflow-hidden card-shadow transition-transform hover:-translate-y-2">
+<div class="h-72 relative overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A peaceful scene of a moka pot on a stovetop in a bright, airy kitchen. Beside it, a ceramic mug sits on a linen towel. The aesthetic is extremely clean and high-end, focusing on the tactile nature of the materials—metal, ceramic, and fabric. Warm golden hour light fills the frame, creating a serene and inviting atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCetlTfsMWn1Bh37ou2lYcAi53BsQ6e5jPWauqTomp3VmjmX7mi_GkBV5guJDkLNRQZyQi7AFfiP2JaMcIpZd7YgEaoN3f237GzDOjl0eXus8wB67rn2w_HOJWjsPa4VY5oxGo_hSWXQMpvB90be2CLBxNmY-8tLN3A-bn1auZCJN3c-C1Cr9yzSTnz5BIrFg9zSLqRP16_nm6uWOUZYLeY9A82uPZcWTYaq28pbQNoMrfjum86D939kd16plFlmRSRMqWjQ6mKt5Ze"/>
+</div>
+<div class="p-lg">
+<div class="flex justify-between items-start mb-sm">
+<h3 class="font-display-lg text-headline-sm text-secondary">Colombia Huila</h3>
+<span class="font-label-md text-primary">$21.00</span>
+</div>
+<p class="text-on-surface-variant font-body-md mb-lg">Classic balance of caramel sweetness, red apple acidity, and a nutty aroma.</p>
+<div class="space-y-sm">
+<div class="flex justify-between text-label-sm text-on-surface-variant italic">
+<span>Light</span>
+<span>Roast Profile</span>
+<span>Dark</span>
+</div>
+<div class="relative h-2 w-full roast-gradient rounded-full">
+<div class="absolute left-[45%] -top-1 w-4 h-4 bg-secondary rounded-full border-2 border-white shadow-sm"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Story Section -->
+<section class="py-xl bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 lg:grid-cols-2 items-center gap-xl">
+<div class="order-2 lg:order-1 relative">
+<div class="relative z-10 rounded-2xl overflow-hidden aspect-square card-shadow">
+<img class="w-full h-full object-cover" data-alt="A portrait of a master roaster inspecting a handful of coffee beans in a sun-lit warehouse. The roaster is wearing an apron, and the environment is filled with large burlap sacks of green coffee. The image has an earthy, warm tone with visible grain, emphasizing the handcrafted and artisanal process of the KOLE roastery. Soft, diffused lighting creates a sense of expertise and passion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARBY3ZACrElyfwLGJNiznfcLuinXxSyXVTE3w-5PQxcI0PkyHIa06Pohv7vNOVJFh8PpgRZs2vjSFKskBSDNtENjCpAusNx6Uo8RSp507tNHJnbOU3mW_nc2hJ65lh55lvsIodQPpkKFhUuHMA7npPiFfHVOIwPnXbck7H_XecxlVrSQBFKa7E9lUA6POaXMQ9MkcJSkdkKDSzfX07zVSqfXYUFSmwJdfqL6gS0yzJdPebMOhMrLQ4CE3p32fK0jvJny6bXivaGAWv"/>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -bottom-xl -left-xl w-48 h-48 bg-primary-container/20 rounded-full blur-3xl z-0"></div>
+</div>
+<div class="order-1 lg:order-2">
+<span class="font-label-md text-tertiary tracking-widest uppercase mb-md inline-block">Since 2014</span>
+<h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-on-surface mb-lg">Born from a passion for the perfect cup.</h2>
+<p class="font-body-lg text-on-surface-variant mb-md">
+                        KOLE started in a small garage with nothing but a 1kg roaster and a dream to bring transparency and quality to the local coffee scene. 
+                    </p>
+<p class="font-body-md text-on-surface-variant mb-xl italic">
+                        "We believe that coffee is more than just a morning routine—it's a sensory journey that connects the grower, the roaster, and the brewer."
+                    </p>
+<button class="flex items-center gap-sm text-primary font-bold group">
+<span class="underline decoration-primary-fixed-dim underline-offset-4">Read Our Story</span>
+<span class="material-symbols-outlined transition-transform group-hover:translate-x-1" data-icon="trending_flat">trending_flat</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-xl px-margin-mobile md:px-margin-desktop max-w-7xl mx-auto">
+<h2 class="font-display-lg text-headline-md text-on-surface mb-xl text-center">Loved by the Community</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="p-lg bg-white rounded-xl border border-outline-variant card-shadow">
+<div class="flex text-primary-container mb-md">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface mb-lg italic">"The Yirgacheffe is hands down the best coffee I've had this year. The floral notes are incredible."</p>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container font-bold">JD</div>
+<div>
+<p class="font-label-md text-on-surface">James D.</p>
+<p class="text-label-sm text-on-surface-variant">Professional Barista</p>
+</div>
+</div>
+</div>
+<div class="p-lg bg-white rounded-xl border border-outline-variant card-shadow">
+<div class="flex text-primary-container mb-md">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface mb-lg italic">"KOLE has transformed my morning ritual. Their subscription service is a lifesaver!"</p>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-tertiary-container flex items-center justify-center text-on-tertiary-container font-bold">SM</div>
+<div>
+<p class="font-label-md text-on-surface">Sarah M.</p>
+<p class="text-label-sm text-on-surface-variant">Home Brewing Enthusiast</p>
+</div>
+</div>
+</div>
+<div class="p-lg bg-white rounded-xl border border-outline-variant card-shadow">
+<div class="flex text-primary-container mb-md">
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface mb-lg italic">"I love the transparency. Knowing exactly where my beans come from makes every sip better."</p>
+<div class="flex items-center gap-sm">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed font-bold">RL</div>
+<div>
+<p class="font-label-md text-on-surface">Robert L.</p>
+<p class="text-label-sm text-on-surface-variant">Café Owner</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- WhatsApp Floating CTA -->
+<a class="fixed bottom-lg right-lg z-50 bg-[#25D366] text-white p-md rounded-full shadow-lg hover:scale-110 transition-transform active:scale-95 flex items-center justify-center" href="#">
+<svg fill="currentColor" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.514-2.961-2.628-.086-.114-.705-.935-.705-1.784 0-.848.443-1.266.602-1.441.159-.175.348-.219.463-.219.116 0 .232.001.334.005.106.004.25-.04.391.297.144.35.492 1.201.535 1.289.043.087.072.188.014.304-.058.116-.087.188-.174.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.174.088.275.073.376-.043.101-.116.435-.506.55-.68.115-.174.232-.145.391-.087.159.058 1.014.478 1.187.565.173.088.29.13.334.203.043.072.043.419-.101.824zM12 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"></path></svg>
+</a>
+<!-- Footer (Shared Component) -->
+<footer class="w-full mt-xl bg-surface-container-low border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-start px-margin-mobile md:px-margin-desktop py-xl w-full max-w-7xl mx-auto gap-xl">
+<div class="max-w-sm">
+<span class="font-display-lg text-headline-sm text-primary">KOLE</span>
+<p class="mt-md text-on-surface-variant">© 2024 KOLE Coffee Roastery. Hand-roasted in small batches with respect for the bean and the earth.</p>
+<div class="flex gap-md mt-lg">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="public">public</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="chat_bubble">chat_bubble</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" data-icon="mail">mail</span>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-2 gap-xl w-full md:w-auto">
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-md text-on-surface uppercase tracking-wider mb-xs">Explore</h4>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Our Story</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Brew Guides</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Wholesale</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-md text-on-surface uppercase tracking-wider mb-xs">Shop</h4>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Subscriptions</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Single Origin</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Blends</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline decoration-transparent hover:decoration-primary" href="#">Gear</a>
+</div>
+</div>
+<div class="w-full md:w-64">
+<h4 class="font-label-md text-on-surface uppercase tracking-wider mb-md">Stay Caffeinated</h4>
+<div class="relative">
+<input class="w-full bg-white border border-outline-variant rounded-lg px-md py-sm focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="Your email address" type="email"/>
+<button class="absolute right-2 top-1 text-primary">
+<span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="px-margin-mobile md:px-margin-desktop py-md border-t border-outline-variant/30 text-center text-label-sm text-on-surface-variant">
+            Sustainability &amp; Ethics | Privacy Policy | Terms of Service
+        </div>
+</footer>
+<script>
+        // Simple Micro-interactions
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('mouseenter', () => {
+                button.classList.add('transition-transform', 'duration-200');
+            });
+        });
+
+        // Sticky header transition
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-sm');
+                header.classList.remove('bg-background/95');
+                header.classList.add('bg-background');
+            } else {
+                header.classList.remove('shadow-sm');
+                header.classList.add('bg-background/95');
+                header.classList.remove('bg-background');
+            }
+        });
+    </script>
+</body></html>

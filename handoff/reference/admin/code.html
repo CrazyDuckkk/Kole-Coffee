@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KOLE Coffee Roastery | Admin Console</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary": "#7b5735",
+                    "inverse-on-surface": "#f5f0e4",
+                    "surface-container-lowest": "#ffffff",
+                    "on-surface-variant": "#534436",
+                    "on-primary-container": "#fffbff",
+                    "outline": "#857464",
+                    "surface-container-low": "#f8f3e7",
+                    "on-secondary-container": "#785433",
+                    "surface-container": "#f2eee2",
+                    "primary": "#864f00",
+                    "surface-dim": "#dedace",
+                    "surface-variant": "#e7e2d6",
+                    "surface-tint": "#895100",
+                    "secondary-fixed-dim": "#eebd94",
+                    "background": "#fef9ed",
+                    "on-primary-fixed": "#2c1600",
+                    "secondary-container": "#fdcba1",
+                    "on-tertiary-fixed": "#3a0a00",
+                    "surface-container-high": "#ede8dc",
+                    "on-secondary": "#ffffff",
+                    "primary-fixed": "#ffdcbc",
+                    "primary-container": "#a86500",
+                    "on-tertiary-fixed-variant": "#7b2e16",
+                    "error": "#ba1a1a",
+                    "on-background": "#1d1c15",
+                    "surface": "#fef9ed",
+                    "surface-bright": "#fef9ed",
+                    "on-primary-fixed-variant": "#683c00",
+                    "on-surface": "#1d1c15",
+                    "on-primary": "#ffffff",
+                    "outline-variant": "#d8c3b1",
+                    "on-tertiary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "tertiary": "#974228",
+                    "primary-fixed-dim": "#ffb86c",
+                    "on-secondary-fixed-variant": "#613f20",
+                    "on-tertiary-container": "#fffbff",
+                    "error-container": "#ffdad6",
+                    "tertiary-fixed-dim": "#ffb59f",
+                    "surface-container-highest": "#e7e2d6",
+                    "on-error": "#ffffff",
+                    "inverse-surface": "#323029",
+                    "tertiary-container": "#b65a3e",
+                    "on-secondary-fixed": "#2e1500",
+                    "secondary-fixed": "#ffdcc1",
+                    "tertiary-fixed": "#ffdbd1",
+                    "inverse-primary": "#ffb86c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "lg": "24px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "sm": "8px",
+                    "xl": "40px",
+                    "md": "16px",
+                    "gutter": "24px",
+                    "unit": "4px",
+                    "xs": "4px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Playfair Display"],
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-sm": ["Be Vietnam Pro"],
+                    "headline-md": ["Playfair Display"],
+                    "label-md": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["36px", {"lineHeight": "42px", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .bg-bean-grain {
+        background-color: #fef9ed;
+        background-image: radial-gradient(#857464 0.5px, transparent 0.5px);
+        background-size: 24px 24px;
+        opacity: 0.05;
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+      }
+      .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+      }
+      .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      .custom-scrollbar::-webkit-scrollbar-thumb {
+        background: #d8c3b1;
+        border-radius: 10px;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background font-body-md text-on-surface custom-scrollbar overflow-x-hidden">
+<!-- Texture Overlay -->
+<div class="bg-bean-grain"></div>
+<div class="flex min-h-screen">
+<!-- NavigationDrawer -->
+<aside class="h-full w-80 fixed left-0 top-0 bg-inverse-surface dark:bg-surface-container-lowest shadow-xl flex flex-col p-md space-y-sm z-50">
+<div class="flex flex-col items-start gap-sm mb-xl px-md">
+<span class="font-display-lg text-headline-sm text-inverse-on-surface">KOLE</span>
+<div class="flex items-center gap-md mt-md">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="A professional headshot of a middle-aged master roaster with a kind smile, wearing a leather apron and a denim shirt. He is standing in a brightly lit artisan coffee roastery with soft warm golden hour light pouring through large windows. The style is cinematic and high-end, featuring soft-focus backgrounds of burlap coffee sacks and vintage roasting machines." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmUKkE4tGqhUtiptNkCATRBItmksbR7X4qxKvC87oFnyKM2aqeJFNwhWwT6eMqq4PzBRVs78dsAQ6EwZuqrW_aEexbajJVPuN0Efvc-T37jnr7KJtfV265ZjIxt_gg-psNau6uy6f8nVbxid8J1ffZ6Vtkhf63HtHrZ5qv6IVnIHOr-cU3kTkKWyYjODszI58o3E6Bw4VKoOUEIcEbX-89iNvFUaecOgipcqZzUKKpUSy8nDup85K-y7wC05AidDUiVVz9JCghIGH1"/>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md font-bold text-inverse-on-surface">Head Roaster</span>
+<span class="text-label-sm text-inverse-on-surface/60">Master Console</span>
+</div>
+</div>
+</div>
+<nav class="flex-1 space-y-xs">
+<!-- Inventory (Inactive) -->
+<a class="flex items-center gap-md text-inverse-on-surface/80 px-md py-sm hover:bg-on-surface-variant/20 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-body-md text-body-md">Inventory</span>
+</a>
+<!-- Roast Schedule (Active) -->
+<a class="flex items-center gap-md bg-secondary text-on-secondary rounded-lg px-md py-sm border-l-4 border-tertiary transition-all duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">fireplace</span>
+<span class="font-body-md text-body-md">Roast Schedule</span>
+</a>
+<!-- Orders (Inactive) -->
+<a class="flex items-center gap-md text-inverse-on-surface/80 px-md py-sm hover:bg-on-surface-variant/20 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">shopping_cart</span>
+<span class="font-body-md text-body-md">Orders</span>
+</a>
+<!-- Settings (Inactive) -->
+<a class="flex items-center gap-md text-inverse-on-surface/80 px-md py-sm hover:bg-on-surface-variant/20 transition-all rounded-lg" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+</nav>
+<div class="pt-xl mt-auto">
+<div class="bg-surface-container-highest/10 p-md rounded-xl border border-outline-variant/20">
+<p class="text-label-sm text-inverse-on-surface/60 mb-sm">Roastery Status</p>
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<span class="text-label-md text-inverse-on-surface">Active Production</span>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Content Area -->
+<main class="flex-1 ml-80 p-margin-desktop">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center mb-xl w-full">
+<div class="flex flex-col">
+<h1 class="font-display-lg text-display-lg text-primary tracking-tight">Roast Master Console</h1>
+<p class="text-body-lg text-on-surface-variant">Monitoring small-batch artisanal production</p>
+</div>
+<div class="flex items-center gap-lg">
+<button class="p-sm text-primary cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-[28px]">search</span>
+</button>
+<button class="p-sm text-primary cursor-pointer active:scale-95 transition-transform relative">
+<span class="material-symbols-outlined text-[28px]">shopping_bag</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-tertiary rounded-full"></span>
+</button>
+</div>
+</header>
+<!-- Stats Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-xl">
+<!-- Total Batches -->
+<div class="bg-white border border-outline-variant p-lg rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-md">
+<div class="p-sm bg-secondary-container rounded-lg">
+<span class="material-symbols-outlined text-on-secondary-container">inventory</span>
+</div>
+<span class="text-label-md text-tertiary font-bold">+12%</span>
+</div>
+<h3 class="text-label-md text-on-surface-variant uppercase tracking-wider">Total Batches</h3>
+<p class="font-display-lg text-headline-md text-primary">1,284</p>
+</div>
+<!-- Active Roasts -->
+<div class="bg-white border border-outline-variant p-lg rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-md">
+<div class="p-sm bg-primary-container rounded-lg">
+<span class="material-symbols-outlined text-on-primary-container">local_fire_department</span>
+</div>
+<span class="flex items-center gap-xs px-sm py-xs bg-tertiary-fixed rounded-full text-[10px] text-on-tertiary-fixed-variant font-bold">LIVE</span>
+</div>
+<h3 class="text-label-md text-on-surface-variant uppercase tracking-wider">Active Roasts</h3>
+<p class="font-display-lg text-headline-md text-primary">4 <span class="text-body-md font-normal text-on-surface-variant">Units</span></p>
+</div>
+<!-- Stock Level -->
+<div class="bg-white border border-outline-variant p-lg rounded-xl shadow-sm hover:shadow-md transition-shadow">
+<div class="flex justify-between items-start mb-md">
+<div class="p-sm bg-tertiary-container rounded-lg">
+<span class="material-symbols-outlined text-on-tertiary-container">package_2</span>
+</div>
+<span class="text-label-md text-error font-bold">Low</span>
+</div>
+<h3 class="text-label-md text-on-surface-variant uppercase tracking-wider">Green Bean Stock</h3>
+<p class="font-display-lg text-headline-md text-primary">842 <span class="text-body-md font-normal text-on-surface-variant">kg</span></p>
+</div>
+</div>
+<!-- Charts Section -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter mb-xl">
+<!-- Activity Chart -->
+<div class="lg:col-span-2 bg-white border border-outline-variant p-lg rounded-xl shadow-sm h-[400px] flex flex-col">
+<div class="flex justify-between items-center mb-xl">
+<div>
+<h2 class="font-display-lg text-headline-sm text-primary">Roasting Activity</h2>
+<p class="text-label-sm text-on-surface-variant">Daily production volume (kg)</p>
+</div>
+<div class="flex gap-sm">
+<button class="px-md py-sm bg-surface-container rounded-lg text-label-md hover:bg-surface-variant transition-colors">Week</button>
+<button class="px-md py-sm bg-primary text-on-primary rounded-lg text-label-md">Month</button>
+</div>
+</div>
+<div class="flex-1 w-full relative flex items-end gap-md pb-md">
+<!-- Simplified Mock Chart -->
+<div class="absolute inset-0 flex items-end">
+<svg class="w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+<path class="opacity-80" d="M0,80 Q20,40 40,60 T80,20 T100,40" fill="none" stroke="#C97F22" stroke-width="3"></path>
+<path class="opacity-60" d="M0,90 Q25,70 50,85 T100,50" fill="none" stroke="#974228" stroke-dasharray="4" stroke-width="2"></path>
+</svg>
+</div>
+<!-- X-Axis Labels -->
+<div class="absolute bottom-0 w-full flex justify-between text-label-sm text-on-surface-variant px-md">
+<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+</div>
+</div>
+</div>
+<!-- Roast Level Indicator Specialty Component -->
+<div class="bg-white border border-outline-variant p-lg rounded-xl shadow-sm flex flex-col">
+<h2 class="font-display-lg text-headline-sm text-primary mb-md">Current Batch Profile</h2>
+<div class="flex-1 space-y-lg">
+<div class="p-md bg-surface-container-low rounded-lg border border-outline-variant/30">
+<p class="text-label-md text-on-surface-variant mb-sm">Ethiopia Yirgacheffe</p>
+<div class="h-2 w-full rounded-full relative mb-md" style="background: linear-gradient(90deg, #FDF8EC 0%, #C97F22 50%, #5E3D1E 100%)">
+<div class="absolute top-1/2 -translate-y-1/2 left-[35%] w-4 h-4 bg-white border-2 border-primary rounded-full shadow-sm"></div>
+</div>
+<div class="flex justify-between text-[10px] text-on-surface-variant font-bold">
+<span>LIGHT</span>
+<span>MEDIUM</span>
+<span>DARK</span>
+</div>
+</div>
+<div class="p-md bg-surface-container-low rounded-lg border border-outline-variant/30">
+<p class="text-label-md text-on-surface-variant mb-sm">Sumatra Mandheling</p>
+<div class="h-2 w-full rounded-full relative mb-md" style="background: linear-gradient(90deg, #FDF8EC 0%, #C97F22 50%, #5E3D1E 100%)">
+<div class="absolute top-1/2 -translate-y-1/2 left-[85%] w-4 h-4 bg-white border-2 border-primary rounded-full shadow-sm"></div>
+</div>
+<div class="flex justify-between text-[10px] text-on-surface-variant font-bold">
+<span>LIGHT</span>
+<span>MEDIUM</span>
+<span>DARK</span>
+</div>
+</div>
+<button class="w-full py-md bg-tertiary text-on-tertiary rounded-xl font-label-md hover:bg-tertiary-container transition-all active:scale-95 shadow-sm">
+                            Generate Roast Profile
+                        </button>
+</div>
+</div>
+</div>
+<!-- Recent Batch Log Table -->
+<div class="bg-white border border-outline-variant rounded-xl shadow-sm overflow-hidden mb-xl">
+<div class="p-lg border-b border-outline-variant flex justify-between items-center bg-surface-container-low">
+<h2 class="font-display-lg text-headline-sm text-primary">Recent Batch Log</h2>
+<button class="flex items-center gap-sm text-label-md text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined">filter_list</span> Filter
+                    </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left">
+<thead>
+<tr class="bg-surface-container text-label-md text-on-surface-variant uppercase tracking-widest">
+<th class="px-lg py-md">Batch ID</th>
+<th class="px-lg py-md">Origin</th>
+<th class="px-lg py-md">Roast Level</th>
+<th class="px-lg py-md">Weight (kg)</th>
+<th class="px-lg py-md">Status</th>
+<th class="px-lg py-md">Operator</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/30">
+<tr class="hover:bg-surface-container-low transition-colors group">
+<td class="px-lg py-md font-bold text-primary">#KB-8921</td>
+<td class="px-lg py-md">Colombia Huila</td>
+<td class="px-lg py-md">Medium-Light</td>
+<td class="px-lg py-md">25.0</td>
+<td class="px-lg py-md">
+<span class="inline-flex items-center gap-sm px-md py-xs bg-green-100 text-green-800 rounded-full text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-green-600"></span> Completed
+                                    </span>
+</td>
+<td class="px-lg py-md">Marcus J.</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-lg py-md font-bold text-primary">#KB-8922</td>
+<td class="px-lg py-md">Brazil Santos</td>
+<td class="px-lg py-md">Medium-Dark</td>
+<td class="px-lg py-md">40.0</td>
+<td class="px-lg py-md">
+<span class="inline-flex items-center gap-sm px-md py-xs bg-orange-100 text-orange-800 rounded-full text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-orange-600 animate-pulse"></span> Cooling
+                                    </span>
+</td>
+<td class="px-lg py-md">Sara P.</td>
+</tr>
+<tr class="hover:bg-surface-container-low transition-colors">
+<td class="px-lg py-md font-bold text-primary">#KB-8923</td>
+<td class="px-lg py-md">Kenya AA Plus</td>
+<td class="px-lg py-md">Light</td>
+<td class="px-lg py-md">12.5</td>
+<td class="px-lg py-md">
+<span class="inline-flex items-center gap-sm px-md py-xs bg-blue-100 text-blue-800 rounded-full text-label-sm">
+<span class="w-1.5 h-1.5 rounded-full bg-blue-600"></span> Warming
+                                    </span>
+</td>
+<td class="px-lg py-md">Marcus J.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Footer -->
+<footer class="w-full mt-xl flex flex-col md:flex-row justify-between items-start px-md py-xl border-t border-outline-variant gap-xl">
+<div class="flex flex-col gap-sm">
+<span class="font-display-lg text-headline-sm text-primary">KOLE Coffee Roastery</span>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">© 2024 KOLE Coffee Roastery. Hand-roasted in small batches. Maintaining heritage through precision roasting technology.</p>
+</div>
+<div class="flex gap-xl">
+<div class="flex flex-col gap-sm">
+<span class="text-label-md font-bold text-on-surface">Resources</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline" href="#">Brew Guides</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline" href="#">Wholesale</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="text-label-md font-bold text-on-surface">System</span>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline" href="#">Help Center</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors underline" href="#">API Docs</a>
+</div>
+</div>
+</footer>
+</main>
+</div>
+<!-- Floating Action Button - Rendered only on Home/Dashboard screens as per instructions -->
+<button class="fixed bottom-margin-desktop right-margin-desktop w-16 h-16 bg-primary text-on-primary rounded-full shadow-2xl flex items-center justify-center cursor-pointer active:scale-95 transition-transform z-[60] hover:bg-primary-container">
+<span class="material-symbols-outlined text-[32px]">add</span>
+</button>
+<script>
+        // Simple Interaction Logic
+        document.querySelectorAll('a, button').forEach(el => {
+            el.addEventListener('click', (e) => {
+                if (el.tagName === 'A' && el.getAttribute('href') === '#') {
+                    e.preventDefault();
+                }
+            });
+        });
+
+        // Dashboard Animation Logic (Micro-interactions)
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.rounded-xl').forEach(card => {
+            card.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-4');
+            observer.observe(card);
+        });
+    </script>
+</body></html>
